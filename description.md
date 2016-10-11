@@ -1,0 +1,1 @@
+    This application should maintain information on all books and their location in the library, all users of the library and their history of use. Search for books by author, information about users who have books, refresh information presence of books in the library.
